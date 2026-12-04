@@ -1,5 +1,14 @@
 export type AccountType = 'ASSET' | 'LIABILITY' | 'EQUITY' | 'REVENUE' | 'EXPENSE';
 
+export type TireCategory = 'ملاكي' | 'ربع نقل' | 'مكروباص' | 'نصف نقل';
+
+export interface StoreSettings {
+  storeName: string;
+  phone: string;
+  address: string;
+  currency: string;
+}
+
 export interface Account {
   code: string;
   name: string;
@@ -16,6 +25,12 @@ export interface Voucher {
   amount: number;
   notes: string;
   postedToJournal: boolean;
+  linkedEntryId?: string;
+  tireCategory?: TireCategory;
+  tireSize?: string;
+  quantity?: number;
+  unitCost?: number;
+  profitMargin?: number;
 }
 
 export interface JournalLine {
