@@ -1,6 +1,6 @@
 export type AccountType = 'ASSET' | 'LIABILITY' | 'EQUITY' | 'REVENUE' | 'EXPENSE';
 
-export type TireCategory = 'ملاكي' | 'ربع نقل' | 'مكروباص' | 'نصف نقل';
+export type TireCategory = 'جميع الأنواع' | 'ملاكي' | 'ربع نقل' | 'مكروباص' | 'نصف نقل';
 
 export interface StoreSettings {
   storeName: string;

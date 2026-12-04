@@ -10,7 +10,7 @@ import {
 import { INITIAL_ACCOUNTS } from './data/initialAccounts';
 import { computeAccountingCycle } from './utils/accountingEngine';
 
-const TIRE_CATEGORIES: TireCategory[] = ['ملاكي', 'ربع نقل', 'مكروباص', 'نصف نقل'];
+const TIRE_CATEGORIES: TireCategory[] = ['جميع الأنواع', 'ملاكي', 'ربع نقل', 'مكروباص', 'نصف نقل'];
 
 const DEFAULT_SETTINGS: StoreSettings = {
   storeName: 'الدولية للإطارات',
